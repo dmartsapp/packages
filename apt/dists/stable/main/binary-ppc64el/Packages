@@ -1,0 +1,19 @@
+Package: shint
+Architecture: ppc64el
+Version: 4.5.2
+Priority: optional
+Section: net
+Maintainer: shint maintainers <https://github.com/dmartsapp/shint/issues>
+Installed-Size: 11096
+Filename: pool/main/s/shint/shint_4.5.2_ppc64el.deb
+Size: 3004240
+MD5sum: 1a75050cebc20b8f214e4950ba673266
+SHA1: f9180415d4ab1ce66e27c9250098157dfdec1670
+SHA256: 8b4acb3d53a7d0a53e6d67a1915d925bff6d16225eb660f40cbcd2d112f44120
+SHA512: aa58cf62b8ecfa19c47692a3eba1912477ab449afe5bd866fc3e55311d2b43414c2c1ea9595a6e912b5a3961e37659ee11232152ec0a75a458bb1114e85a54ac
+Homepage: https://shint.dmarts.app
+Description: Network checks in one command: ping, ports, web, DNS, TLS and more
+ shint checks a network from one binary: ping, TCP and UDP ports, web
+ requests, DNS, TLS certificates, NTP, sockets and routes, with text or JSON
+ output. It needs no privileges.
+

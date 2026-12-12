@@ -1,0 +1,19 @@
+Package: shint
+Architecture: arm64
+Version: 4.5.2
+Priority: optional
+Section: net
+Maintainer: shint maintainers <https://github.com/dmartsapp/shint/issues>
+Installed-Size: 10520
+Filename: pool/main/s/shint/shint_4.5.2_arm64.deb
+Size: 3003420
+MD5sum: 2228dd542c4e46eec74158aa8c733beb
+SHA1: 02d09fc220cc3ca177df26b1dcce8a81d08ad6cf
+SHA256: 55a91815c0c5c5ba5ce1a05cc880864b3502ea32ce174c1695b6d3fb5efedf84
+SHA512: c618fb96d2bd8bd7647c943e93cc08d81c5596bc3c57a21e1313c982bb5bc23e4cca77ee9cb9c698450f06bb43ccd3b216ced2f81e35232873140de764796860
+Homepage: https://shint.dmarts.app
+Description: Network checks in one command: ping, ports, web, DNS, TLS and more
+ shint checks a network from one binary: ping, TCP and UDP ports, web
+ requests, DNS, TLS certificates, NTP, sockets and routes, with text or JSON
+ output. It needs no privileges.
+

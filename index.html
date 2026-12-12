@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dmarts.app packages</title>
+<style>body{font-family:system-ui,sans-serif;max-width:46rem;margin:3rem auto;padding:0 1rem;line-height:1.5}pre{background:#f4f4f4;padding:.8rem;overflow-x:auto}code{font-size:.95em}</style>
+</head>
+<body>
+<h1>dmarts.app packages</h1>
+<p>The apt and dnf repository for <a href="https://shint.dmarts.app">shint</a>. Add it once; <code>apt upgrade</code> and <code>dnf upgrade</code> then bring each new release.</p>
+<h2>Debian, Ubuntu</h2>
+<pre>sudo install -d -m 0755 /etc/apt/keyrings
+curl -fsSL https://pkg.dmarts.app/dmarts.gpg | sudo tee /etc/apt/keyrings/dmarts.gpg &gt;/dev/null
+echo "deb [signed-by=/etc/apt/keyrings/dmarts.gpg] https://pkg.dmarts.app/apt stable main" | sudo tee /etc/apt/sources.list.d/dmarts.list
+sudo apt update &amp;&amp; sudo apt install shint</pre>
+<h2>Fedora, RHEL, Rocky, Alma</h2>
+<pre>sudo curl -fsSL -o /etc/yum.repos.d/dmarts.repo https://pkg.dmarts.app/rpm/dmarts.repo
+sudo dnf install shint</pre>
+<h2>The signing key</h2>
+<p>The repository and every <code>.rpm</code> are signed by <a href="dmarts.asc">this key</a>, fingerprint <code>A013 557F 6284 0E5A 632C 83F4 1991 7BCE 531A 8073</code>.</p>
+<h2>Versions here</h2>
+<ul>
+<li><a href="https://github.com/dmartsapp/shint/releases/tag/v4.5.2">shint 4.5.2</a></li>
+</ul>
+<p>Older versions are on <a href="https://github.com/dmartsapp/shint/releases">shint's releases</a>. Architectures: amd64, arm64, 32-bit arm and ppc64le.</p>
+</body>
+</html>

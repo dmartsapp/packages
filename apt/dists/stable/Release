@@ -1,0 +1,44 @@
+Architectures: amd64 arm64 armhf ppc64el
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 19:18:08 +0000
+Description: shint, from https://pkg.dmarts.app
+Label: dmarts.app
+Origin: dmarts.app
+Suite: stable
+MD5Sum:
+ fe11028c56a4b922c2ba64155dcd7700              836 main/binary-amd64/Packages
+ d1152424d61b55b00db7cdd363a1f1d9              571 main/binary-amd64/Packages.gz
+ eda9e31b03201015e9f2ea28fe023bcb              836 main/binary-arm64/Packages
+ d47c02bca9f1e4d587f8e712d366289e              567 main/binary-arm64/Packages.gz
+ 62000d8fc1d25fea372173fb61ba870f              836 main/binary-armhf/Packages
+ e31ac012436c490fb3a1ac31ff9118b7              568 main/binary-armhf/Packages.gz
+ c86f895df41511739056d344c45a6f75              840 main/binary-ppc64el/Packages
+ 31c96242b3d3f73e2fb38a7dda7b21af              571 main/binary-ppc64el/Packages.gz
+SHA1:
+ 0a200e4b8af631c7029093745545265e722e415d              836 main/binary-amd64/Packages
+ 7e49b0299bac4b376442f225ee7733153660cb50              571 main/binary-amd64/Packages.gz
+ ac90e816b526bcf7d373adaf48dfcaea3443c4e9              836 main/binary-arm64/Packages
+ c13829005f319b5313e026627cb2dce0050d5d25              567 main/binary-arm64/Packages.gz
+ a43b6a0d3e4b85ef070dc993bb61c0b45703780f              836 main/binary-armhf/Packages
+ 3a031000b2c69a8b1115230473bb86aec7c004bc              568 main/binary-armhf/Packages.gz
+ 42c738fce521ca70f0187dfb2d12954972f2f495              840 main/binary-ppc64el/Packages
+ 553365a3ef48913431ce4ac8b78358387f682685              571 main/binary-ppc64el/Packages.gz
+SHA256:
+ c1a02c444beb4a5edba6256736acfe66d49951be683827454251a354b4f3aaf8              836 main/binary-amd64/Packages
+ f6d5e4200ec14ccc8280b76c23f4c3f87ee01d60a7afe2cb3b088cbeb64c4960              571 main/binary-amd64/Packages.gz
+ 873935297f6c9c849829647f9b1550887704b8234f365440bf3691c2fb808286              836 main/binary-arm64/Packages
+ 93f0c8d8037fa8b9402f5e6572cda437bda31696d4d9b6425bee8c80f3df6ee3              567 main/binary-arm64/Packages.gz
+ d3970cfb234257d723cdddb100d7db62b8cb644bf713f5e1affe07e7ed9283d2              836 main/binary-armhf/Packages
+ 3a9d0cd54a77c6ac53c2921b9e515310b4d4b485dca02933f145e9a016563a72              568 main/binary-armhf/Packages.gz
+ 7d1427469d07ce02f9dace818d51c776d0b7eac82289c39174fff24e40c6885f              840 main/binary-ppc64el/Packages
+ 3e5d8e4a0c4aacc325937abdf4c7ebee96e6e99bade6d705aaa435d7cf6dc266              571 main/binary-ppc64el/Packages.gz
+SHA512:
+ 75c178204e96cf8a6145166b7540abbeb3430aa35b45c36a0c6d93e47c72746c3d20460b78589cdc66d5af798f15ef2ba2e1a732eb05829f76d26aefd47c2ec8              836 main/binary-amd64/Packages
+ a0a29fe94edca2ff4c56c69f6ce6ffd6910ed64ebba7d4484f1aff51d9dc8a14c2b3a52d391b6e918ccd40f29ee4aee1249b795a8c64ff24fd0e4589622d7f8f              571 main/binary-amd64/Packages.gz
+ 2f3a451052ae52d8721b8207acf63891643a252149424dac9aaefed13d2f0aabf086973d608bec492b8396a2ca8870cfbe6ed0869e55f2f1ab2ff7cca7e852aa              836 main/binary-arm64/Packages
+ e9878906399a22bc3aa1f65f9134ea0a1b6125cfc2ee7488250884ae0f4e293b3d41988f2f15568a31f3a7ef43836e8f6e083b498d414638073b5c4e80369888              567 main/binary-arm64/Packages.gz
+ ca96137c617adcc504aa2a510b896ec905e0915464fd5645f7a0c49e40f05725cc29d728b1a63fbf256e30efad3b5dea4db471cc53a8fbd29f71624f09ef0791              836 main/binary-armhf/Packages
+ 821aa4df92f3bd61d31adf936a743bf605235a828059e356ab171c05c79bb1fa18a61a72d5525ae67aa0af64cc3ea21355af1459de9d0fbe5ad77d5a4923b277              568 main/binary-armhf/Packages.gz
+ d16171ad142ada8ecd5a2f03d8bbc5bae838808d8dd9969bc2c1c3b5a2ee03aa9d837ae7db0b3cc0bf4d24ed6fde165aac7ff5ee2d26ea4223a98946c6c38f23              840 main/binary-ppc64el/Packages
+ 7056d30418a91c5ffb3bf10ed493e231dc7d60f3d06daca4b3a1246f332e2e58bd7119384a6c5cd5512a29979118cfbb0da2ff470f1f4d1d36505b2c2b15aa1e              571 main/binary-ppc64el/Packages.gz

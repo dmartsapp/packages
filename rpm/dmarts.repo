@@ -1,0 +1,8 @@
+[dmarts]
+name=dmarts.app packages
+baseurl=https://pkg.dmarts.app/rpm
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://pkg.dmarts.app/dmarts.asc
+metadata_expire=6h
